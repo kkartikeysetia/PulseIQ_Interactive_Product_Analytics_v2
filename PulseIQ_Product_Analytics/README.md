@@ -4,17 +4,19 @@
 
 > **Data honesty:** The first-run sample population and its history are synthetic. The Product Sandbox is interactive: when you create a test user or perform an action, the application writes a new event row to the local SQLite database. Those are real database writes, but they are still local test activity—not customer telemetry. The sandbox's AI response is a labelled placeholder and does not call an LLM. No competitor scores are preloaded; benchmark observations must be entered by the analyst with evidence.
 
+
 ## Core Capabilities
 
-- Product usage analytics and feature adoption measurement
-- User journey, conversion funnel and drop-off analysis
-- Cohort-based retention analysis and behavioural segmentation
-- A/B experiment evaluation using statistical hypothesis testing
-- SQL-based data extraction and aggregation
-- Interactive dashboards and KPI reporting
-- Data validation, event tracking and quality monitoring
-- Excel reporting and formula-based analysis
-- Competitor UX benchmarking with evidence documentation
+- **Product & Experience Analytics:** Feature adoption, user engagement, product usage metrics, user journey analysis and conversion funnel tracking.
+- **Behavioural Analytics:** Cohort-based retention, user segmentation, drop-off analysis and engagement trends.
+- **Statistical Analysis:** A/B testing, hypothesis testing, conversion lift, statistical significance and confidence interval analysis.
+- **SQL & Data Analysis:** Data extraction, filtering, joins, aggregations, CTEs and analytical queries using SQLite.
+- **Spreadsheet & Reporting:** Excel formula-based analysis, lookup functions (XLOOKUP, INDEX/MATCH), conditional calculations, KPI reporting and PivotTable-ready data exports.
+- **Business Intelligence & Visualization:** Interactive dashboards, KPI tracking, trend analysis and data visualization using Streamlit and Plotly.
+- **Data Quality & Governance:** Event validation, duplicate detection, missing-value checks and product telemetry quality monitoring.
+- **Secondary Research & Benchmarking:** Structured competitor UX benchmarking, feature comparisons and evidence-based observations.
+- **Product Instrumentation:** Event tracking, event taxonomy, user activity logging and product analytics data pipelines.
+
 
 ## Technology stack
 
