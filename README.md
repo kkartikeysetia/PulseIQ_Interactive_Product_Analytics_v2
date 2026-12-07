@@ -4,6 +4,21 @@
 
 PulseIQ Interactive AI product analytics workbench with SQLite event instrumentation, SQL-based adoption/funnel/retention analysis, A/B testing, UX benchmarking, data-quality checks and Excel reporting
 
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Database & Querying | SQLite, SQL |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Plotly |
+| Dashboard Development | Streamlit |
+| Statistical Analysis | Hypothesis Testing, A/B Testing |
+| Spreadsheet Reporting | Microsoft Excel, OpenPyXL |
+| Testing | Python Unittest |
+| Version Control | Git, GitHub |
+
 ## Application Screenshots
 
 ### 1. Executive Overview
