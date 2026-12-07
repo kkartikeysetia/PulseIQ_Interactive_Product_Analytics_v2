@@ -1,4 +1,4 @@
-# Network Service Monitoring & Incident Desk
+# PulseIQ — AI Product Experience & Usage Analytics Platform
 
 🚀 Live Demo: 
 
