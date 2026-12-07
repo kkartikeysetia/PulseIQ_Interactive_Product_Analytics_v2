@@ -1,6 +1,6 @@
 # PulseIQ — AI Product Experience & Usage Analytics Platform
 
-🚀 Live Demo: 
+🚀 Live Demo: https://pulseiq-ai-analytics.streamlit.app/
 
 PulseIQ Interactive AI product analytics workbench with SQLite event instrumentation, SQL-based adoption/funnel/retention analysis, A/B testing, UX benchmarking, data-quality checks and Excel reporting
 
